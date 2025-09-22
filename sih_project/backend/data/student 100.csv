@@ -1,0 +1,120 @@
+student_id,student_name,interests,skills,achievements,major,location,language
+1,Anaya Singh,"Human Resources, Employee Relations","Communication, MS Office, Organizational Skills","HR Analytics Certification, Employee Engagement Award",Human Resources,Mumbai,English
+2,Rohit Kumar,"Digital Marketing, Social Media Strategy","Creativity, Social Media, Communication","Digital Marketing Certification, Social Media Campaign Winner",Marketing,New Delhi,English
+3,Kavya Sharma,"Data Analytics, Business Intelligence","Excel, SQL, Analytical Skills","Data Science Bootcamp Graduate, Analytics Competition Finalist",Data Science,Bengaluru,English
+4,Arjun Patel,"Office Management, Administrative Support","Organization, Time Management, Attention to Detail","Office Efficiency Award, Administrative Excellence Certificate",Business Administration,New Delhi,Hindi
+5,Pooja Mehta,"Software Development, Programming","Programming (Python, Java, C++), Debugging","Coding Competition Winner, Software Development Internship",Computer Science,Bengaluru,English
+6,Aditya Verma,"Content Creation, SEO Writing","Writing, SEO, Creativity","Content Writing Contest Winner, SEO Certification",Journalism,Remote,English
+7,Sneha Joshi,"Sales Strategy, Customer Relations","Communication, Negotiation, Research","Sales Achievement Award, Customer Relationship Excellence",Business,Mumbai,English
+8,Vikram Singh,"Research Methodologies, Data Collection","Analytical Skills, Domain Knowledge","Research Paper Published, Data Collection Methodology Expert",Research Studies,Pune,English
+9,Meera Nair,"Graphic Design, Visual Communication","Adobe Photoshop, Creativity","Design Competition Winner, Adobe Certified Associate",Fine Arts,Remote,English
+10,Karan Desai,"Financial Analysis, Accounting","Accounting Basics, Excel, Attention to Detail","Financial Modeling Certification, Accounting Excellence Award",Finance,Mumbai,English
+11,Nisha Gupta,"IT Support, System Administration","Troubleshooting, Customer Service, IT Basics","IT Support Certification, System Administration Training",Information Technology,Noida,Hindi
+12,Suresh Reddy,"Digital Marketing, Campaign Management","Social Media, Content Creation, Analytics","Digital Marketing Campaign Success, Analytics Certification",Marketing,Hyderabad,Telugu
+13,Deepak Sharma,"Mechanical Design, Product Development","CAD, Problem-solving, Technical Knowledge","CAD Design Competition Winner, Mechanical Engineering Project",Mechanical Engineering,Pune,English
+14,Anjali Rathore,"Business Analysis, Process Improvement","Data Analysis, Communication, Excel","Business Analysis Certification, Process Improvement Award",Business,Gurugram,English
+15,Ritu Kaur,"Social Media Management, Content Marketing","Communication, Creativity, Social Media Platforms","Social Media Growth Achievement, Content Marketing Success",Marketing,Remote,Punjabi
+16,Rahul Joshi,"Electrical Systems, Circuit Design","Circuit Design, MATLAB, Problem-solving","Circuit Design Project Winner, MATLAB Programming Certification",Electrical Engineering,Bengaluru,English
+17,Shweta Patel,"Legal Research, Documentation","Research, Writing, Communication","Legal Research Publication, Moot Court Competition Participant",Law,New Delhi,English
+18,Abhishek Singh,"Data Science, Machine Learning","Python, R, Machine Learning","Machine Learning Project Winner, Data Science Hackathon",Data Science,Bengaluru,English
+19,Divya Malhotra,"Customer Service, Problem Resolution","Communication, Problem-solving","Customer Service Excellence Award, Problem Resolution Specialist",Business Administration,Noida,Hindi
+20,Priya Jha,"Graphic Design, Branding","Creativity, Adobe Illustrator","Best Poster Design Award, Brand Identity Project",Fine Arts,Mumbai,English
+21,Aman Garg,"Machine Learning, Data Visualization","Python, Pandas, Data Visualization","ML Competition Runner-up, Visualization Workshop",Computer Science,Hyderabad,English
+22,Ishita Naik,"Content Writing, Blog Management","Writing, Editing, SEO","Blog Award Winner, SEO Workshop Certificate",Journalism,Remote,English
+23,Rakesh Saini,"Marketing Strategy, Campaign Management","Social Media, Analytics, Creativity","Marketing Campaign Finalist, Analytics Certification",Marketing,Jaipur,Hindi
+24,Neha Tandon,"Human Resources, Talent Management","Communication, MS Excel","HR Internship, HR Excellence Award",Human Resources,Gurugram,English
+25,Mahesh Rao,"Robotics, Embedded Systems","Arduino, Sensors, Programming","Robotics Fest Winner, Embedded Systems Project",Robotics Engineering,Bengaluru,English
+26,Sunita Dey,"Event Planning, Public Relations","Organization, Public Speaking","PR Competition Winner, Event Coordinator Award",Event Management,Kolkata,Bengali
+27,Tarun Kapoor,"App Development, UI/UX","Java, XML, Design Tools","App Launch, UI/UX Certificate",Computer Science,Pune,English
+28,Sheetal Jain,"Financial Modeling, Investment Analysis","Excel, Financial Analysis","Investment Competition Finalist, Modeling Workshop",Finance,Mumbai,English
+29,Ankit Chatterjee,"Mechanical Automation, CAD","CAD, Technical Drawing","Mechanical Design Award, Automation Project",Mechanical Engineering,Chennai,Tamil
+30,Sanya Dubey,"Content Marketing, Copywriting","Creativity, Copywriting, SEO","Copywriting Contest Winner, Content Marketing Intern",Marketing,Remote,English
+31,Arvind Singh,"Civil Engineering, Structural Design","AutoCAD, Problem-solving","Bridge Design Competition Winner, AutoCAD Certificate",Civil Engineering,New Delhi,English
+32,Komal Sharma,"Digital Illustration, Photography","Digital Art, Adobe Photoshop","Photo Exhibit Winner, Illustration Workshop",Fine Arts,Jaipur,English
+33,Pratik Deshmukh,"Software Testing, Quality Assurance","Manual Testing, Automation Tools","Test Automation Project, QA Internship",Information Technology,Pune,Marathi
+34,Nidhi Agarwal,"Social Work, Community Engagement","Communication, Leadership","Social Service Award, Community Volunteer Project",Social Work,New Delhi,Hindi
+35,Harsh Chauhan,"Blockchain, Smart Contracts","Solidity, Ethereum","Blockchain Hackathon Winner, Smart Contract Project",Computer Science,Bengaluru,English
+36,Tanya Jain,"Database Management, SQL","SQL, ERD Design, Data Organization","Database Design Project, SQL Challenge Winner",Data Science,Gurugram,English
+37,Rajiv Das,"Telecommunication, RF Engineering","RF Analysis, MATLAB","Telecommunication Seminar Speaker, MATLAB Certificate",Electrical Engineering,Bengaluru,English
+38,Simran Kaur,"Marketing Analysis, CRM","CRM Tools, Data Analysis","CRM Implementation Intern, Marketing Analytics Award",Marketing,Chandigarh,Punjabi
+39,Adarsh Tyagi,"Web Development, Front-End Design","HTML, CSS, JavaScript","Web App Hackathon Winner, Front-End Project",Computer Science,Noida,English
+40,Pallavi Sen,"Creative Writing, Poetry","Poetry, Creativity","Poetry Slam Winner, Creative Writing Workshop",English Literature,Kolkata,Bengali
+41,Tushar Gupta,"Market Research, Consumer Analytics","Survey Design, Analytics","Market Research Internship, Consumer Insights Award",Business,Mumbai,English
+42,Aarav Suri,"App Development, Android","Java, UI Design","Android App Launch, App Design Certificate",Computer Science,Hyderabad,English
+43,Deepti Kaul,"Chemical Engineering, Lab Research","Laboratory Skills, Chemical Analysis","Lab Innovation Award, Research Paper Published",Chemical Engineering,Pune,English
+44,Naman Mehta,"Artificial Intelligence, Neural Networks","Python, TensorFlow","AI Project Winner, Neural Network Simulation",Computer Science,Bengaluru,English
+45,Varsha Bhatt,"Public Health, Data Analysis","Survey Analysis, SPSS","Public Health Competition, SPSS Certificate",Public Health,New Delhi,English
+46,Rishabh Jain,"Economics, Data Visualization","Research, Tableau","Economic Survey Award, Tableau Visualization Project",Economics,New Delhi,Hindi
+47,Shruti Menon,"HR Training, Employee Welfare","Training Design, Communication","Employee Welfare Project, HR Training Intern",Human Resources,Chennai,English
+48,Surya Pandey,"Game Development, Unity","Unity, C#, Animation","Game Design Award, Unity Hackathon Finalist",Computer Science,Pune,English
+49,Bhavna Chopra,"Strategic Planning, Consulting","Strategic Analysis, Presentation","Consulting Case Winner, Strategic Plan Project",Business,Gurugram,English
+50,Yash Khanna,"Electrical Engineering, Embedded Systems","Circuit Design, Embedded C","Embedded Systems Project, Electrical Innovation Prize",Electrical Engineering,Bengaluru,English
+51,Ritu Pandey,"Speech Therapy, Communication Disorders","Counseling, Speech Training","Speech Aid Volunteer Award, Therapy Workshop",Speech Pathology,Mumbai,Marathi
+52,Sarthak Sinha,"Virtual Reality, Game Design","Unity, 3D Modeling","VR Game Development Project, Game Workshop Winner",Computer Science,Hyderabad,English
+53,Amrita Das,"Travel Blogging, Content Writing","Blogging, SEO","Travel Blog Award, Content Writing Internship",Journalism,Remote,English
+54,Vikas Chauhan,"Data Entry, Database Updates","Excel, Data Management","Data Entry Contest Winner, Database Update Project",Business Administration,Noida,Hindi
+55,Pallavi Mishra,"Policy Analysis, Social Research","Policy Writing, Analytical Skills","Policy Paper Published, Social Research Finalist",Public Policy,New Delhi,English
+56,Rohan Sharma,"Cloud Computing, AWS","AWS Tools, Python","Cloud Certification, AWS Project",Computer Science,Bengaluru,English
+57,Kritika Ghosh,"Fashion Design, Textile Analysis","Fabric Testing, Fashion Illustration","Fashion Show Winner, Textile Analysis Project",Fashion Design,Mumbai,English
+58,Swati Jha,"Political Science, Research","Report Writing, Data Collection","Research Presentation Award, Data Gathering Project",Political Science,New Delhi,English
+59,Gaurav Joshi,"Entrepreneurship, Startup Development","Business Model, Pitching","Startup Contest Finalist, Pitch Deck Creator",Entrepreneurship,Bengaluru,English
+60,Neeraj Reddy,"Cybersecurity, Vulnerability Analysis","Network Security, Python","Cyber Awareness Speaker, Vulnerability Audit Project",Cybersecurity,Hyderabad,English
+61,Akshita Verma,"Journalism, News Reporting","Investigative Writing, Editing","Journalism Internship, Feature Story Award",Journalism,New Delhi,English
+62,Navneet Singh,"Internal Audit, Corporate Finance","Auditing, Accounting Skills","Audit Internship, Finance Case Winner",Finance,Gurugram,English
+63,Shikha Gupta,"Event Marketing, Social Engagement","Marketing, Event Management","Marketing Festival Winner, Social Engagement Award",Marketing,Mumbai,English
+64,Vishal Rathore,"Energy Management, Sustainability","Data Analysis, Research","Sustainability Workshop, Energy Project Lead",Environmental Science,New Delhi,English
+65,Arpita Jain,"Hospitality, Guest Relations","Hospitality, Communication","Guest Relation Award, Hotel Management Internship",Hospitality Management,Jaipur,English
+66,Rajesh Kumar,"Supply Chain, Operations","Organization, Logistics","Supply Chain Optimization Project, Operations Award",Supply Chain Management,Chennai,English
+67,Dhruv Bhatia,"Library Science, Information Management","Cataloging, Excel Skills","Library Management Award, Cataloging Certification",Library Science,New Delhi,Hindi
+68,Meenakshi Paul,"Financial Planning, Portfolio Management","MS Excel, Portfolio Analysis","Portfolio Design Contest, Financial Workshop",Finance,Mumbai,English
+69,Praveen Gupta,"UI Design, Interaction Research","Prototyping, UI Tools","UI Design Competition Finalist, Interaction Research",Design,Bengaluru,English
+70,Sneha Pillai,"Public Policy, Non-Profit Work","Policy Analysis, Communication","Non-Profit Internship, Public Policy Essay Contest",Public Policy,New Delhi,English
+71,Mudit Jain,"AI Ethics, Social Impact","Python, Research","Social Impact Project, AI Ethics Conference",Computer Science,Bengaluru,English
+72,Amrit Singh,"Production Engineering, Workflow Design","Process Mapping, Documentation","Production Efficiency Award, Workflow Case Study",Industrial Engineering,Pune,English
+73,Kiran Bedi,"Teaching, Lesson Planning","Lesson Design, Communication","Teaching Contest Winner, Lesson Plan Project",Education,Chandigarh,English
+74,Deepa Kaur,"Nutrition, Public Health","Diet Planning, Report Writing","Nutrition Program Volunteer, Public Health Award",Nutrition Science,New Delhi,English
+75,Sagar Parmar,"Investment Banking, Corporate Strategy","Financial Modeling, Presentation","Investment Case Study Winner, Strategy Internship",Finance,Mumbai,English
+76,Ila Shah,"Product Management, Market Research","Product Planning, Data Analysis","Product Launch Award, Market Research Internship",Business,Bengaluru,English
+77,Tanvi Kapoor,"App Marketing, Brand Strategy","Marketing, Communication","App Marketing Internship, Brand Strategy Workshop",Marketing,Mumbai,English
+78,Shubham Aggarwal,"Pharmaceutical Research, Lab Testing","Analysis, Chemical Research","Pharma Lab Project, Research Internship",Pharmacy,Hyderabad,English
+79,Garima Yadav,"Urban Planning, GIS Mapping","GIS Tools, Urban Analytics","GIS Mapping Competition Winner, Urban Planning Project",Urban Planning,New Delhi,English
+80,Nilesh Patil,"Technical Support, Hardware Repair","Troubleshooting, Hardware Installation","Technical Support Internship, Hardware Repair Project",Information Technology,Pune,Marathi
+81,Kavitha Suresh,"Legal Aid, Case Research","Legal Writing, Research Skills","Legal Aid Volunteer, Case Study Winner",Law,Chennai,Tamil
+82,Farhan Sheikh,"App Store Optimization, Analytics","ASO, Data Analytics","App Growth Award, ASO Workshop Participant",Marketing,Bengaluru,English
+83,Akriti Dey,"Social Entrepreneurship, Outreach","Social Impact Analysis, Campaign Design","Outreach Leadership Award, Social Entrepreneurship Intern",Social Entrepreneurship,Kolkata,English
+84,Yogesh Chauhan,"Virtual Assistant Services, Scheduling","Time Management, MS Office","Best Scheduler Award, Virtual Assistant Course",Business Administration,Remote,Hindi
+85,Priyanka Roy,"Water Resource Engineering, Field Research","Surveying, Civil Engineering Skills","Water Project Internship, Field Research Award",Civil Engineering,New Delhi,English
+86,Rajat Mishra,"Backend Development, API Design","Python, REST APIs","Backend API Project, Python Development Intern",Computer Science,Bengaluru,English
+87,Shraddha Kapur,"Retail Analytics, Consumer Behavior","Analytics, Retail Tools","Retail Analytics Certificate, Consumer Insights Project",Business,Mumbai,English
+88,Nikita Sinha,"Insurance Analysis, Financial Services","Risk Analysis, Data Entry","Insurance Project, Financial Services Internship",Finance,Pune,English
+89,Shivam Sharma,"Event Hosting, Cultural Activities","Hosting, Music, Leadership","Cultural Fest Host, Music Club Leader",Event Management,New Delhi,English
+90,Sandeep Gupta,"Traffic Engineering, Simulation","Simulation Tools, Data Analysis","Traffic Simulation Project, Engineering Competition",Civil Engineering,Bengaluru,English
+91,Jyoti Mathur,"SAP ERP, Enterprise Management","SAP Tools, Data Management","SAP Certification, Enterprise Project",Information Systems,Gurugram,English
+92,Snehal Shah,"Data Governance, Policy Compliance","Policy Documentation, Data Analysis","Data Governance Internship, Policy Compliance Award",Data Science,Mumbai,English
+93,Pankaj Singh,"App Security, Ethical Hacking","Security Testing, Penetration Testing","Ethical Hacking Contest Finalist, Security Internship",Cybersecurity,Hyderabad,English
+94,Ranjana Shukla,"Mobile App Design, iOS Development","Swift, Design Thinking","iOS App Launch, Mobile Design Workshop",Computer Science,Bengaluru,English
+95,Anjali Mehta,"Social Media Strategy, Content Creation","Branding, Content Calendars","Social Media Growth Initiatives, Content Engagement",Marketing,Remote,English
+96,Mohan Iyer,"Cloud Infrastructure, DevOps","Docker, Kubernetes, AWS","DevOps Internship, Cloud Automation Project",Computer Science,Bengaluru,English
+97,Rhea Kapoor,"UX Research, Wireframing","User Testing, Figma","UX Portfolio, Research Project",Design,Pune,English
+98,Darshan Rathod,"Mechanical Engineering, CAD","SolidWorks, 3D Modeling","Mechanical Design Internship, CAD Competition",Mechanical Engineering,Chennai,English
+99,Swati Gupta,"Content Writing, SEO","SEO, Blogging","SEO Certification, Content Writing Intern",Journalism,Remote,English
+100,Nikhil Desai,"Data Science, Visualization","Python, Tableau","Data Science Bootcamp, Visualization Project",Data Science,Bengaluru,English
+101,Kavita Joshi,"Digital Marketing, Campaigns","Google Analytics, SEM","Digital Marketing Award, Campaign Internship",Marketing,Mumbai,English
+102,Tarun Mehra,"Electrical Engineering, Circuit Testing","Circuit Analysis, MATLAB","Lab Project Winner, Engineering Internship",Electrical Engineering,Hyderabad,English
+103,Mansi Patel,"Human Resource Management","Payroll, HRIS","Internship in HR, Employee Relations Award",Human Resources,Pune,English
+104,Rajiv Nair,"Software Testing, Automation","Selenium, Python","QA Automation Internship, Bug Tracking",Information Technology,Bengaluru,English
+105,Divya Joshi,"Graphic Design, Visual Arts","Illustrator, Photoshop","Design Internship, Art Competition Winner",Fine Arts,Jaipur,English
+106,Aditya Singh,"Content Strategy, Copywriting","Copywriting, SEO","Content Strategy Project, Writing Award",Marketing,Remote,English
+107,Priya Sharma,"Business Analysis, Data Interpretation","Excel, SQL","Analysis Competition, Business Project",Business,Gurugram,English
+108,Vikram Chawla,"Marketing Analytics, Consumer Research","Qualtrics, Google Analytics","Consumer Insights Award, Analytics Internship",Marketing,Mumbai,English
+109,Meera Nair,"Mechanical Design, Product Innovation","AutoCAD, Prototyping","Product Design Contest Winner, CAD Project",Mechanical Engineering,Pune,English
+110,Rohit Verma,"Project Management, Operations","MS Project, Scheduling","Operations Internship, Project Planning Award",Project Management,New Delhi,English
+111,Sneha Agarwal,"Data Annotation, Machine Learning","Annotation Tools, Python","Annotation Internship, ML Dataset Labeling",Data Science,Bengaluru,English
+112,Ankit Desai,"Network Engineering, System Administration","Cisco, Troubleshooting","Network Setup Internship, Cisco Certification",Information Technology,Noida,English
+113,Priyanka Yadav,"Digital Content, Social Media Management","Social Media Platforms, Creativity","Social Media Growth Project, Content Creation Award",Marketing,Remote,English
+114,Karan Sharma,"Research and Development, Innovation","Experimentation, Data Analysis","R&D Internship, Innovation Award",Research Studies,Bengaluru,English
+115,Anjali Kapoor,"Environmental Science, Sustainability","Data Collection, GIS","Sustainability Project, Environmental Internship",Environmental Science,New Delhi,English
+116,Umang Patel,"Legal Research, Documentation","Legal Drafting, MS Office","Legal Aid Internship, Case Research Award",Law,New Delhi,English
+117,Divya Kaur,"Culinary Arts, Food Technology","Cooking, Food Safety","Culinary Internship, Food Tech Certification",Food Science,Mumbai,English
+118,Rishabh Mehta,"Economics, Public Policy","Research, Report Writing","Policy Paper Award, Economic Research Internship",Economics,New Delhi,English
+119,Saisha Malik,"UX/UI Design, Wireframing","Adobe XD, User Testing","UX Internship, Wireframing Project",Design,Pune,English

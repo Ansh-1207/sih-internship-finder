@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+        body {
+            font-family: 'Lato', sans-serif;
+            line-height: 1.5;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        .container {
+            max-width: 8.5in;
+            min-height: 11in;
+            margin: auto;
+            padding: 40px;
+            background-color: #ffffff;
+            border: 1px solid #dee2e6;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+        .header h1 {
+            font-size: 36px;
+            margin: 0;
+            color: #007bff;
+        }
+        .contact-info {
+            margin-top: 5px;
+            color: #555;
+            font-size: 14px;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        .section h2 {
+            font-size: 20px;
+            color: #343a40;
+            border-bottom: 1px solid #dee2e6;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+        .section p, .section li {
+            font-size: 14px;
+            color: #495057;
+        }
+        .section ul {
+            padding-left: 20px;
+            list-style-type: disc;
+        }
+        .skills-list {
+            padding: 10px;
+            background-color: #f1f3f5;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>{{ name }}</h1>
+            <p class="contact-info">{{ email }} | {{ phone }}</p>
+        </header>
+
+        <section class="section">
+            <h2>Summary</h2>
+            <p>{{ summary }}</p>
+        </section>
+
+        <section class="section">
+            <h2>Experience</h2>
+            {{ experience_html | safe }}
+        </section>
+
+        <section class="section">
+            <h2>Projects</h2>
+            {{ projects_html | safe }}
+        </section>
+
+        <section class="section">
+            <h2>Skills</h2>
+            <p class="skills-list">{{ skills }}</p>
+        </section>
+    </div>
+</body>
+</html>

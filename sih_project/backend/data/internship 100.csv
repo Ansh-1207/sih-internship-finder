@@ -1,0 +1,107 @@
+internship_id,title,department,location,required_skills,description,source_site,language
+1,HR Intern,Human Resources,Mumbai,"Communication, MS Office, organizational skills","Assist in recruitment, resume screening, onboarding, payroll info gathering, policy distribution.",Internshala,English
+2,Marketing Intern,Marketing,New Delhi,"Creativity, social media, communication","Manage social media, create marketing content, assist in campaigns, track analytics.",Internshala,English
+3,Data Analyst Intern,Data Science,Bengaluru,"Excel, SQL, analytical skills","Analyze datasets, reports, dashboards, support decision-making.",Internshala,English
+4,Office Assistant Intern,Administration,Noida,"Organization, time management, attention to detail","Handle clerical tasks, filing, scheduling, assist daily operations.",Internshala,Hindi
+5,Software Developer Intern,IT/Software,Bengaluru,"Programming (Python, Java, C++), debugging","Assist coding, testing, debugging software modules, team participation.",Internshala,English
+6,Content Writing Intern,Marketing/Content,Remote,"Writing, SEO, creativity","Generate blog posts, social media, marketing content optimizing engagement and SEO.",Internshala,English
+7,Sales Intern,Sales,Mumbai,"Communication, negotiation, research","Assist sales presentations, customer research, deal negotiation, account management.",Indeed,English
+8,Research Intern,Research,Pune,"Analytical skills, domain knowledge","Support research activities, data collection and analysis.",LinkedIn,English
+9,Graphic Design Intern,Design,Remote,"Adobe Photoshop, creativity","Assist in creating design materials, visual content for marketing.",Internshala,English
+10,Finance Intern,Finance,Mumbai,"Accounting basics, Excel, attention to detail","Assist financial statements, data entry, auditing support.",Internshala,English
+11,IT Support Intern,IT Support,Noida,"Troubleshooting, customer service, IT basics","Help with hardware/software issues, IT ticket escalation.",Internshala,Hindi
+12,Digital Marketing Intern,Marketing,Hyderabad,"Social media, content creation, analytics","Manage campaigns, content calendar, performance tracking.",LinkedIn,Telugu
+13,Mechanical Engineering Intern,Engineering,Pune,"CAD, problem-solving, technical knowledge","Help design, test, and improve mechanical systems and prototypes.",Internshala,English
+14,Business Analyst Intern,Business,Gurugram,"Data analysis, communication, Excel","Assist in requirements gathering, data analysis, and reporting.",Indeed,English
+15,Social Media Intern,Marketing,Remote,"Communication, creativity, social media platforms","Manage social media content and interactions, boost engagement.",Internshala,English
+16,Electrical Engineering Intern,Engineering,Bengaluru,"Circuit design, MATLAB, problem-solving","Support product design, testing, and documentation for electrical components.",Internshala,English
+17,Legal Intern,Legal,New Delhi,"Research, writing, communication","Assist legal research, document preparation, case management.",LinkedIn,English
+18,Data Science Intern,Data Science,Bengaluru,"Python, R, machine learning","Support analytics projects, model building, and data visualization.",Internshala,English
+19,Customer Service Intern,Customer Support,Noida,"Communication, problem-solving","Handle customer queries, support ticket resolution, feedback collection.",Internshala,Hindi
+20,Web Development Intern,IT/Software,Remote,"HTML, CSS, JavaScript, React","Build web interfaces, implement responsive design, debug codebase.",Internshala,English
+21,Product Management Intern,Business,Bengaluru,"Market research, analytics, presentation","Assist roadmap planning, research competitor products, prepare pitch decks.",LinkedIn,English
+22,Network Engineering Intern,IT/Networking,Hyderabad,"Networking basics, troubleshooting, CCNA","Support network setup, monitor performance, troubleshoot base issues.",Internshala,English
+23,Clinical Research Intern,Life Sciences,Pune,"Life sciences knowledge, data analysis","Assist with clinical trials, data logging, report generation.",LinkedIn,English
+24,Chemistry Intern,Chemical Sciences,Mumbai,"Lab techniques, chemistry basics","Support experiments, sample analysis, documentation.",Internshala,English
+25,Project Management Intern,Business/PMO,Gurugram,"Organization, time management, MS Office","Assist in tracking project progress, meeting notes, scheduling.",Internshala,English
+26,Hardware Design Intern,Electronics/IT,Bengaluru,"PCB design, hardware knowledge","Help with device prototyping, circuit testing, documentation.",Internshala,English
+27,Social Impact Intern,Non-profit/CSR,New Delhi,"Communication, analytics, event planning","Support awareness programs, project reporting, community engagement.",LinkedIn,Hindi
+28,App Development Intern,IT/Software,Remote,"Flutter, Android Studio, Dart","Assist in mobile app coding, bug fixes, documentation.",Internshala,English
+29,Data Entry Intern,Administration/Data,Noida,"Typing speed, attention to detail","Input records, verify datasets, maintain spreadsheets.",Internshala,English
+30,Biomedical Engineering Intern,Engineering/BioTech,Bengaluru,"Lab skills, biomedical engineering","Support device calibration, experiment analysis, medical data logging.",LinkedIn,English
+31,Machine Learning Intern,IT/Data Science,Hyderabad,"Python, libraries (scikit-learn, TensorFlow)","Build and test ML models, annotate data, evaluate metrics.",Internshala,English
+32,Operations Intern,Business/Operations,Mumbai,"Problem-solving, process analysis","Assist with process mapping, daily operations, reporting.",Internshala,English
+33,Editorial Intern,Publishing/Content,Remote,"Writing, editing, research","Assist with proofreading, fact-checking, article creation.",Internshala,English
+34,Civil Engineering Intern,Engineering,New Delhi,"Structural analysis, AutoCAD","Support design approval, material sourcing, modeling.",Internshala,English
+35,Supply Chain Intern,Logistics,Chennai,"Logistics management, negotiation, Excel","Track orders, optimize routes, support vendor queries.",LinkedIn,Tamil
+36,Cloud Computing Intern,IT/Software,Bengaluru,"AWS, Azure, cloud concepts","Work on cloud configurations, test cloud services, monitor performance.",Internshala,English
+37,Architecture Intern,Architecture,Pune,"AutoCAD, SketchUp, drawing skills","Support architectural design, drawing plans, material lists.",Internshala,English
+38,Robotics Intern,Robotics/Engineering,Bengaluru,"Arduino, sensors, programming","Assist with robot assembly, microcontroller programming, testing.",Internshala,English
+39,Translation Intern,Linguistics/Content,Remote,"Language proficiency, translation, editing","Translate articles, proofread language versions, document standardization.",LinkedIn,Bengali
+40,Data Annotation Intern,Data Science,Hyderabad,"Annotation tools, detail orientation","Label data for ML training, validate annotations, support QA.",Internshala,English
+41,Event Management Intern,Marketing/Admin,Kolkata,"Event planning, communication","Coordinate logistics, vendor management, schedule events.",Internshala,Bengali
+42,Video Editing Intern,Multimedia/Content,Remote,"Editing software (Premiere, Final Cut)","Edit footage, add transitions, optimize clips for social media.",Internshala,English
+43,Investment Research Intern,Finance/Economics,Mumbai,"financial modeling, analysis, Excel","Research stocks/bonds, prepare reports, assist investment team.",LinkedIn,English
+44,QA Testing Intern,IT/Software,Pune,"Manual testing, automation, reporting","Test modules, report issues, assist QA automation scripts.",Internshala,Marathi
+45,Journalism Intern,Media/Content,New Delhi,"Communication, research, writing","Assist with news gathering, interview scheduling, copy editing.",LinkedIn,Hindi
+46,Corporate Communications Intern,Communications,Gurugram,"PR skills, writing, presentation","Draft press releases, internal memos, assist media outreach.",Internshala,English
+47,Photography Intern,Multimedia/Content,Jaipur,"Photography, editing software","Support shoots, edit photos, catalog workflow.",Internshala,English
+48,Blockchain Intern,IT/Blockchain,Bengaluru,"Solidity, Ethereum, programming","Write smart contracts, assist distributed app development, test code.",LinkedIn,English
+49,Environment Intern,Sustainability,New Delhi,"Environmental science, analytics","Conduct field surveys, collect samples, data reporting.",Internshala,English
+50,Corporate Strategy Intern,Business/Strategy,Mumbai,"Strategic analysis, business insights","Support market analysis, strategy meetings, presentation prep.",LinkedIn,English
+51,Statistics Intern,Data Science,Bengaluru,"Probability theory, R/Excel","Analyze experiment results, statistical modeling, report preparation.",Internshala,English
+52,Agricultural Tech Intern,AgriTech/Engineering,Pune,"IoT, data analysis, agronomics","Support product deployment, sensor data collection, farm visits.",Internshala,Marathi
+53,Food Technology Intern,Food Science,Hyderabad,"Chemistry, food processing, lab skills","Assist with product testings, lab reporting, workflow support.",Internshala,English
+54,NGO Outreach Intern,Non-profit/CSR,Kolkata,"Communication, community engagement","Contact stakeholders, support campaigns, assist fundraising events.",LinkedIn,Bengali
+55,Cybersecurity Intern,IT/Security,Hyderabad,"Security basics, ethical hacking","Monitor networks, perform vulnerability scans, support reports.",Internshala,English
+56,E-commerce Intern,Business/Marketing,Bengaluru,"E-commerce tools, analytics","Support online campaigns, order tracking, inventory analysis.",Internshala,English
+57,Actuarial Intern,Finance/Statistics,Mumbai,"Actuarial maths, Excel, probability","Support pricing models, insurance analysis, risk assessment.",LinkedIn,English
+58,Logistics Intern,Logistics,Chennai,"Routing, scheduling, analytics","Assist with route planning, delivery scheduling, shipment tracking.",Internshala,English
+59,Public Relations Intern,PR/Communications,New Delhi,"Media outreach, writing","Draft media releases, manage journalist contacts, event support.",LinkedIn,English
+60,Chatbot Development Intern,IT/Software/AI,Bengaluru,"Python, NLP frameworks, chatbot tools","Build and refine chatbots, implement conversation flows, bug fixes.",Internshala,English
+61,Chemistry Lab Intern,Chemical Sciences,Pune,"Wet lab skills, organizational skills","Prepare samples, run experiments, note results, clean lab equipment.",Internshala,English
+62,Systems Analyst Intern,IT/Business,Gurugram,"Systems analysis, databases","Analyze workflows, suggest optimizations, prepare documentation.",Internshala,English
+63,Plant Biology Intern,BioTech/Research,Bengaluru,"Botany, lab skills, data analysis","Support experiment setup, monitor plant growth, document findings.",LinkedIn,English
+64,Hospitality Intern,Hotel Management,Jaipur,"Customer service, hospitality basics","Assist with guest relations, room logistics, event support.",Internshala,English
+65,Animation Intern,Multimedia/Content,Remote,"Animation tools (Blender, Maya)","Assist with animation production, design assets, rendering.",Internshala,English
+66,Insurance Intern,Insurance/Finance,Mumbai,"Communication, data analysis","Support claims processing, customer calls, data entry.",LinkedIn,English
+67,HR Analytics Intern,Human Resources,Bengaluru,"Excel, HRIS systems, report generation","Analyze HR metrics, prepare reports, support talent initiatives.",Internshala,English
+68,Java Developer Intern,IT/Software,Hyderabad,"Java, OOP, data structures","Implement code in Java applications, fix bugs, run tests.",Internshala,English
+69,Social Research Intern,Social Sciences,New Delhi,"Survey design, SPSS, analysis","Assist with survey rollout, data cleaning, initial analysis.",LinkedIn,Hindi
+70,Technical Writer Intern,IT/Content,Remote,"Writing, documentation tools","Draft technical guides, document software features, edit release notes.",Internshala,English
+71,Retail Intern,Business/Retail,Mumbai,"Customer service, merchandising","Assist with inventory display, sales analysis, customer management.",Internshala,English
+72,Climate Action Intern,Environmental Sci,New Delhi,"Data collection, environmental policy","Help with climate data collection, support initiatives, event coordination.",LinkedIn,English
+73,Front-End Developer Intern,IT/Software,Remote,"React, HTML/CSS, Javascript","Code UI components, fix layout bugs, work with design team.",Internshala,English
+74,Backend Developer Intern,IT/Software,Bengaluru,"Python, Flask, SQL","Develop backend APIs, connect database, bug fixing.",Internshala,English
+75,Manufacturing Intern,Engineering,Pune,"Process analysis, documentation","Observe workflow, support reporting, help with checklist creation.",Internshala,Marathi
+76,Data Governance Intern,IT/Data Management,Mumbai,"Data privacy, regulations, Excel","Audit data access rights, document policies, support compliance reports.",LinkedIn,English
+77,Policy Research Intern,Social Sciences,New Delhi,"Research, policy analysis, writing","Assist in policy brief drafting, data research, presentation compilation.",LinkedIn,English
+78,Mental Health Outreach Intern,Non-profit/NGO,Kolkata,"Communication, event planning, empathy","Support campaigns, organize wellness events, document feedback.",LinkedIn,Bengali
+79,HR Operations Intern,Human Resources,Gurugram,"HR process, Excel, communication","Document employee records, support HR projects, schedule interviews.",Internshala,English
+80,Product Design Intern,Design,Bengaluru,"CAD, creative thinking, prototyping","Assist product concept, mockup creation, usability studies.",Internshala,English
+81,Textile Engineering Intern,Engineering,Chennai,"Textile science, lab skills","Run material tests, report quality, document protocols.",Internshala,Tamil
+82,Mobile App Testing Intern,IT/Software/QA,Remote,"App testing, bug reporting, attention to detail","Test apps for bugs, document issues, propose fixes.",Internshala,English
+83,Investment Banking Intern,Finance,Mumbai,"Financial analysis, modeling, Excel","Support pitch decks, financial research, assist client presentations.",LinkedIn,English
+84,Field Sales Intern,Sales/Business,New Delhi,"Field sales, communication, reporting","Visit prospects, report calls, market analysis.",Internshala,English
+85,Embedded Systems Intern,Electronics/Engineering,Bengaluru,"Embedded C, hardware debugging","Code and test embedded systems, document bugs, support project team.",Internshala,English
+86,Chemistry Research Intern,Chemical Sciences,Hyderabad,"Chemistry theory, analysis, lab skills","Prepare chemicals, run tests, analyze findings.",LinkedIn,English
+88,Cloud DevOps Intern,IT/Software,Bengaluru,"AWS, Linux, scripting","Automate deployment pipelines, monitor servers, write scripts.",Internshala,English
+89,Video Production Intern,Media/Content,Mumbai,"Videography, editing software","Shoot video content, edit for brand campaigns, upload to media platforms.",LinkedIn,English
+90,Mobile UX Research Intern,Design,Pune,"User research, wireframing","Conduct usability tests, analyze feedback, document findings.",Internshala,English
+91,Procurement Intern,Operations/Logistics,Gurugram,"Sourcing, negotiation, Excel","Support vendor management, data entry, purchase order processing.",LinkedIn,English
+92,Social Campaign Intern,Marketing/NGO,Remote,"Communication, campaign planning","Assist with social cause outreach, design creatives, track campaign effectiveness.",Internshala,English
+93,Finance Reporting Intern,Finance,Mumbai,"Accounting, MS Excel, report writing","Help with monthly financial statements, compliance, ad-hoc analysis.",Internshala,English
+94,Power Electronics Intern,Engineering,Bengaluru,"Power circuits, MATLAB, lab techniques","Assist with hardware testing, simulate designs, record performance data.",Internshala,English
+95,Education Technology Intern,EdTech,Remote,"EdTech tools, content creation","Support online learning platform QA, develop digital modules, student queries.",LinkedIn,English
+96,Interior Design Intern,Design,Jaipur,"Design tools, creativity","Create room layouts, select materials, assist site visits and documentation.",Internshala,English
+97,Research & Development Intern,R&D,Bengaluru,"Experimentation, data analysis","Help prototype innovations, document processes, analyze comparative results.",LinkedIn,English
+98,Agricultural Survey Intern,AgriTech,Chandigarh,"Surveying, data collection","Conduct crop surveys, record farm data, assist rural reporting.",Internshala,Punjabi
+99,Healthcare Analytics Intern,Data Science/Healthcare,Hyderabad,"Statistics, data visualization","Assess hospital metrics, visualize reports, suggest efficiency improvements.",LinkedIn,English
+100,Electrical Testing Intern,Engineering,Chennai,"Circuit testing, documentation","Test electrical components, record readings, document technical anomalies.",Internshala,English
+101,HR Training Intern,Human Resources,Pune,"Presentation, communication","Support employee induction, training session planning, documentation.",Internshala,English
+102,SEO Analyst Intern,Marketing/Content,Remote,"SEO tools, analytics, writing","Analyze website SEO, suggest optimizations, prepare keyword reports.",Internshala,English
+103,Brand Management Intern,Marketing,Mumbai,"Branding basics, creativity, social media","Assist brand campaigns, manage digital presence, collate performance metrics.",LinkedIn,English
+104,Automation Testing Intern,IT/Software/QA,Remote,"Selenium, scripting, analytics","Develop automation scripts, test software releases, report issues.",Internshala,English
+105,Energy Conservation Intern,Engineering/Sustainability,New Delhi,"Energy analysis, reporting","Assist survey of energy usage, document recommendations, create awareness.",LinkedIn,English
+106,Hospitality Event Intern,Hotel Management,Jaipur,"Hospitality skills, event planning","Help with event logistics, guest support, vendor coordination.",Internshala,English
+107,Legal Documentation Intern,Legal,New Delhi,"MS Office, research, organizing files","Prepare case files, review documents, assist with case briefs and records.",LinkedIn,English
