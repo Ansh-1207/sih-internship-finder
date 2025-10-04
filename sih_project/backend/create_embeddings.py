@@ -1,86 +1,100 @@
 import os
+import csv
 import chromadb
 from sentence_transformers import SentenceTransformer
-from sqlalchemy.orm import Session
-from app.database import SessionLocal
-from app.models import Internship
 
 # --- Configuration ---
-embedding_model = SentenceTransformer('all-MiniLM-L6-v2')
+# The correct relative path to your data directory.
+DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
+DATA_FILE = os.path.join(DATA_DIR, "C:/Users/User/Desktop/SIH/sih_project/backend/data/internship 100.csv")
+
 CHROMA_DB_PATH = os.path.join(os.path.dirname(__file__), "chroma_db_data")
 COLLECTION_NAME = "internships"
 
-def create_and_seed_embeddings():
-    """
-    Reads data from the main SQL database, creates rich embeddings,
-    and seeds them into a new ChromaDB vector database.
-    """
-    print("--- Starting Embedding Generation and Seeding Process ---")
-    
+# --- Initialization ---
+print("Initializing ChromaDB and SentenceTransformer...")
+try:
     chroma_client = chromadb.PersistentClient(path=CHROMA_DB_PATH)
+    embedding_model = SentenceTransformer('all-MiniLM-L6-v2')
+except Exception as e:
+    print(f"❌ FATAL ERROR: Could not initialize models or ChromaDB client. Details: {e}")
+    exit()
 
-    # 1. Delete the old collection if it exists for a fresh start
-    try:
-        if COLLECTION_NAME in [c.name for c in chroma_client.list_collections()]:
-            print(f"Deleting existing collection: '{COLLECTION_NAME}'")
-            chroma_client.delete_collection(name=COLLECTION_NAME)
-    except Exception as e:
-        print(f"Error deleting collection: {e}")
-        return
+# Create or get the collection
+print(f"Checking for existing collection '{COLLECTION_NAME}'...")
+try:
+    internship_collection = chroma_client.get_collection(name=COLLECTION_NAME)
+    print("Collection found. Deleting old data...")
+    chroma_client.delete_collection(name=COLLECTION_NAME)
+    internship_collection = chroma_client.create_collection(name=COLLECTION_NAME)
+    print("Collection reset.")
+except Exception as e:
+    print("Collection not found. Creating new collection...")
+    internship_collection = chroma_client.create_collection(name=COLLECTION_NAME)
+    print("New collection created.")
 
-    # 2. Create a new collection with the 'cosine' distance metric
-    print(f"Creating new collection: '{COLLECTION_NAME}'")
-    internship_collection = chroma_client.create_collection(
-        name=COLLECTION_NAME,
-        metadata={"hnsw:space": "cosine"}
-    )
+# --- Data Loading and Processing ---
+print(f"Loading data from {DATA_FILE} and generating embeddings...")
+documents = []
+metadatas = []
+ids = []
+processed_count = 0
 
-    # 3. Fetch data from the main database
-    db: Session = SessionLocal()
-    try:
-        internships = db.query(Internship).all()
-        if not internships:
-            print("❌ ERROR: No internships found in the main database. Please seed it first.")
-            return
-        
-        print(f"Found {len(internships)} internships to process.")
-
-        documents, metadatas, ids = [], [], []
-
-        for intern in internships:
-            # Create a descriptive sentence for better semantic search
-            context_rich_text = (
-                f"Job Title: {intern.title}. "
-                f"Field of work: {intern.department}. "
-                f"Job Description: {intern.description} "
-                f"Required technical skills include: {intern.required_skills}."
+try:
+    with open(DATA_FILE, mode='r', encoding='utf-8') as file:
+        reader = csv.DictReader(file)
+        for row in reader:
+            # Combine relevant fields into a single text string for the embedding model.
+            embedding_text = (
+                f"Title: {row.get('title', '')}. "
+                f"Department: {row.get('department', '')}. "
+                f"Skills: {row.get('required_skills', '')}. "
+                f"Description: {row.get('description', '')}"
             )
-            documents.append(context_rich_text)
-            metadatas.append({
-                "title": intern.title,
-                "company": "Placeholder Company",
-                "description": intern.description,
-                "location": intern.location,
-                "required_skills": intern.required_skills
-            })
-            ids.append(str(intern.internship_id))
+            
+            documents.append(embedding_text)
+            
+            # Use a temporary dictionary to build metadata and filter out None values.
+            temp_metadata = {
+                "title": row.get("title", None),
+                "department": row.get("department", None),
+                "location": row.get("location", None),
+                "description": row.get("description", None),
+                "required_skills": row.get("required_skills", None)
+            }
+            
+            # FILTER: Create a new dictionary with only non-null values
+            # This is the key fix to prevent the TypeError.
+            filtered_metadata = {k: v for k, v in temp_metadata.items() if v is not None}
+            metadatas.append(filtered_metadata)
 
-        print("Generating embeddings for all documents...")
-        embeddings = embedding_model.encode(documents).tolist()
-        
-        internship_collection.add(
-            embeddings=embeddings,
-            documents=documents,
-            metadatas=metadatas,
-            ids=ids
-        )
-        
-        print(f"✅ Successfully added {len(internships)} embeddings to ChromaDB.")
+            id_value = row.get("internship_id", processed_count)
+            ids.append(str(id_value))
+            
+            processed_count += 1
+            if processed_count % 10 == 0:
+                print(f"Processed {processed_count} rows...")
 
-    finally:
-        db.close()
+except FileNotFoundError:
+    print(f"❌ ERROR: The file '{DATA_FILE}' was not found. Please check the file path.")
+    exit()
+except Exception as e:
+    print(f"❌ An error occurred during data processing: {e}")
+    exit()
 
-# This makes the script runnable from the command line
-if __name__ == "__main__":
-    create_and_seed_embeddings()
+# --- Embedding Generation and Adding to DB ---
+if not documents:
+    print("⚠️ No data was processed. The database will be empty. Please check your CSV file.")
+else:
+    print(f"Generating embeddings for {len(documents)} documents. This may take a while...")
+    embeddings = embedding_model.encode(documents).tolist()
+    print("✅ Embeddings generated.")
 
+    print("Adding embeddings to ChromaDB collection...")
+    internship_collection.add(
+        embeddings=embeddings,
+        documents=documents,
+        metadatas=metadatas,
+        ids=ids
+    )
+    print(f"✅ Successfully added {len(embeddings)} items to the '{COLLECTION_NAME}' collection.")
