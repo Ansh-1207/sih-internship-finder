@@ -1,32 +1,20 @@
 from sqlalchemy import Column, Integer, String, Text
-from .database import Base # Import Base from your database.py file
+from app.database import Base # MODIFIED: Changed from .database to app.database
 
-# ====================================================================
-#                           STUDENT MODEL
-# ====================================================================
-class Student(Base):
-    __tablename__ = "students"
-    
-    student_id = Column(Integer, primary_key=True)
-    student_name = Column(String, nullable=True) # Added this
-    major = Column(String, nullable=True)
-    interests = Column(Text, nullable=True)
-    skills = Column(Text, nullable=True)
-    achievements = Column(Text, nullable=True)  # Added this
-    location = Column(String, nullable=True)  # <-- ADD THIS
-    language = Column(String, nullable=True)  # <-- ADD THIS
-
-# ====================================================================
-#                          INTERNSHIP MODEL
-# ====================================================================
 class Internship(Base):
     __tablename__ = "internships"
-    
-    internship_id = Column(Integer, primary_key=True)
-    title = Column(String)
-    department = Column(String, nullable=True)   # Added this
-    location = Column(String, nullable=True)     # Added this
-    required_skills = Column(Text, nullable=True)
+    internship_id = Column(Integer, primary_key=True, index=True)
+    title = Column(String, index=True)
     description = Column(Text, nullable=True)
-    source_site = Column(String, nullable=True)  # Added this
-    language = Column(String, nullable=True)  # <-- ADD THIS
+    department = Column(String, nullable=True)
+    location = Column(String, nullable=True)
+    required_skills = Column(String, nullable=True)
+
+class Student(Base):
+    __tablename__ = "students"
+    student_id = Column(Integer, primary_key=True, index=True)
+    name = Column(String)
+    major = Column(String)
+    skills = Column(String)
+    interests = Column(String)
+
